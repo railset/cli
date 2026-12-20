@@ -2,6 +2,19 @@
 
 What changed in each release of Railset, newest first.
 
+## 0.2.5, 20 December 2026
+
+- **Fixed:** on a Team or Enterprise account, or on a Mac whose settings an organization manages,
+  Railset's line above where you type never showed, and Claude Code said a Railset hook was
+  skipped. Railset now starts it the way Claude Code leaves to your plugins on those accounts, so
+  it should show there too.
+- **Fixed:** an epic Claude wrote could leave out the lines Railset reads it by, so Railset
+  couldn't list it. Claude now checks each epic it writes and fixes any Railset can't read.
+- **Changed:** a mockup Claude makes for you opens in your browser, and Claude says so, rather than
+  pointing you to a folder Finder hides.
+- **Fixed:** a library Railset uses had known security problems; Railset now uses the fixed
+  version.
+
 ## 0.2.4, 12 November 2026
 
 - **Fixed:** after the honest feedback on your idea, Railset went straight on to your roadmap, with
