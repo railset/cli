@@ -70,7 +70,7 @@ From then on, in that folder:
 
 ## Commands
 
-What `railset help` prints in version 0.2.4:
+What `railset help` prints in version 0.2.5:
 
 ```text
 ▗▛━━━▜▖  railset
@@ -106,6 +106,7 @@ Run by Claude Code itself at the start of each session:
   railset hook session-start    Tells Claude Code that Railset is working
   railset hook show             Tells Claude Code what to show above the prompt
   railset hook marks            Tells Claude Code what to show in place of marks
+  railset hook compacted        Tells Claude Code what to add after a compaction
 
 Run by git itself, in a project setup made, for each push:
   railset git-credential        Hands git the GitHub sign-in for a push
